@@ -21,7 +21,3 @@
 - 請把圖片轉成俯視角度
 
 - 請把圖片轉成側視角度
-
-git remote add origin git@github-hk01:kpkonghk01/ai-img-gen-comparison.git
-git branch -M master
-git push -u origin master
