@@ -1,5 +1,5 @@
-import { testCases } from "./testCases.js";
-import type { TestCase } from "./testCases.js";
+import { testCases } from "./testCasesSC.js";
+import type { TestCase } from "./testCasesSC.js";
 import fs from "fs";
 import path from "path";
 import { RESULTS_DIR } from "./config.js";
@@ -127,7 +127,7 @@ async function saveResultImage(
 }
 
 async function main() {
-  for (let i = 9; i < testCases.length; ++i) {
+  for (let i = 0; i < testCases.length; ++i) {
     const tc = testCases[i]!;
     console.log(
       `Running test ${i + 1} / ${testCases.length}: ${tc.prompt.slice(0, 60)}...`,
