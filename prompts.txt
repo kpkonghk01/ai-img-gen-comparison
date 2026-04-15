@@ -1,0 +1,14 @@
+Follow the following requirements:
+- init the repo with pnpm, typescript configuration
+- install `@google/genai` and `dotenv`
+- write a program to run the tests in @test-cases.md 
+- docs are in @docs/ 
+- We want to compare `wan2.7-image-pro` and `gemini-3.1-flash-image-preview` in those test cases
+- save the generated images into `./images/results/`
+- make a `RESULTS.md` to present the test results
+
+Ask me if anything is not clear
+
+for image to image test, use the image in @images/references/distracted boyfriend meme.webp
+
+try copy and hardcode the prompts in test cases, don't read it from md in the program.
