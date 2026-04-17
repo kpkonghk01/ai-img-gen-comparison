@@ -67,6 +67,52 @@ Make a high resolution Where's Waldo image. it should be very complex and filled
 
 ---
 
+### Test 9
+
+**Prompt:**  
+Design a stylish magazine cover for a technology magazine with the masthead 'FUTURE NOW' in large bold uppercase at the top. Subtitle: 'The AI Issue — How artificial intelligence is reshaping work, art, and everyday life'. Include the following coverlines arranged around a central portrait: 'Inside: The Rise of Creative Machines', 'Feature: 8 Breakthroughs That Will Change Everything', 'Interview: Dr. Jane Li on Responsible AI', and footer text 'Issue 27 • June 2026'. Use a photorealistic city skyline at dusk as the background, modern sans-serif typography, clear typographic hierarchy, and ensure all text is legible and naturally integrated into a realistic magazine cover layout.
+| Gemini | Wan 2.7 |
+|--------|---------|
+| ![Gemini Image](images/results/09_gemini_text2img.webp) | ![Wan Image](images/results/09_wan27_text2img.webp) |
+
+---
+
+### Test 10
+
+**Prompt:**  
+設計一張專業的科技雜誌封面，主標題為『未來現在』（大寫醒目字體，置頂）。副標題：『人工智能專輯：重塑工作、藝術與日常生活的力量』。封面重點文案請包含：『專題：創意機器的崛起』、『長文訪談：李博士談負責任的AI』、『深度報導：八項改變世界的突破』，以及頁尾小字『第27期 · 2026年6月』。背景使用未來感城市景與人物半身肖像，排版呈現真實雜誌封面風格，繁體字體需清晰可讀並與畫面自然融合。
+| Gemini | Wan 2.7 |
+|--------|---------|
+| ![Gemini Image](images/results/10_gemini_text2img.webp) | ![Wan Image](images/results/10_wan27_text2img.webp) |
+
+---
+
+### Test 11
+
+**Prompt:**  
+设计一张专业的科技杂誌封面，主标题为“未来现在”（醒目加粗并置顶）。副标题：‘人工智能专辑：重塑工作、艺术与日常生活的力量’。封面文案请包含：‘专题：创造性机器的崛起’、‘深度专访：李博士谈负责任的AI’、‘特别报道：8项将改变一切的突破’，以及页脚小字‘第27期 · 2026年6月’。背景为科技感城市夜景与人物肖像，排版像真实封面，简体中文文本需要清晰、可读且与画面自然融合。
+| Gemini | Wan 2.7 |
+|--------|---------|
+| ![Gemini Image](images/results/11_gemini_text2img.webp) | ![Wan Image](images/results/11_wan27_text2img.webp) |
+
+---
+
+### Test 12
+
+**Prompt:**  
+Create a promotional poster for the 'International AI & Creativity Summit 2026' that prominently displays the mixed-language headline: 'Join Us — 歡迎參加 — 欢迎参加'. Ensure the SAME Chinese sentence appears twice on the poster: once in Traditional Chinese and once in Simplified Chinese (they should convey identical content but use their respective scripts).
+
+Traditional: '2026 國際人工智慧與創意高峰會，匯聚藝術家、工程師與政策制定者，主題演講、工作坊與討論會。地點：香港會議展覽中心；日期：2026年9月12-13日。報名：www.example.com/ai-summit.'
+
+Simplified: '2026 国际人工智能与创意峰会，汇聚艺术家、工程师与政策制定者，主题演讲、工作坊与讨论会。地点：香港会议展览中心；日期：2026年9月12-13日。报名：www.example.com/ai-summit.'
+
+Also include an English paragraph: 'A two-day conference exploring the intersection of artificial intelligence and creative practice. Keynotes, workshops, and panels with artists, engineers, and policymakers. Register at www.example.com/ai-summit.' Place the Traditional and Simplified Chinese sentences visibly (for example side-by-side, stacked, or as two instances of the same paragraph) so both scripts are clearly legible in the final design. Include visible date and venue area, a clear call-to-action button area, and space for a small sponsor logo.
+| Gemini | Wan 2.7 |
+|--------|---------|
+| ![Gemini Image](images/results/12_gemini_text2img.webp) | ![Wan Image](images/results/12_wan27_text2img.webp) |
+
+---
+
 ## Image-to-Image Prompts
 
 ## **Source reference for all cases:** `images/references/distracted boyfriend meme.webp`

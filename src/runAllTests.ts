@@ -127,28 +127,29 @@ async function saveResultImage(
 }
 
 async function main() {
-  for (let i = 9; i < testCases.length; ++i) {
-    const tc = testCases[i]!;
-    console.log(
-      `Running test ${i + 1} / ${testCases.length}: ${tc.prompt.slice(0, 60)}...`,
-    );
+  let i = 11;
+  // for (let i = 11; i < testCases.length; ++i) {
+  const tc = testCases[i]!;
+  console.log(
+    `Running test ${i + 1} / ${testCases.length}: ${tc.prompt.slice(0, 60)}...`,
+  );
 
-    // Gemini
-    try {
-      const geminiResult = await generateImageWithGemini(tc, i);
-      await saveResultImage(geminiResult, i, "gemini", tc.type);
-    } catch (e) {
-      console.error(`Gemini failed for test #${i}:`, e);
-    }
-
-    // Wan 2.7
-    try {
-      const wanResult = await generateImageWithWan(tc, i);
-      await saveResultImage(wanResult, i, "wan27", tc.type);
-    } catch (e) {
-      console.error(`Wan 2.7 failed for test #${i}:`, e);
-    }
+  // Gemini
+  try {
+    const geminiResult = await generateImageWithGemini(tc, i);
+    await saveResultImage(geminiResult, i, "gemini", tc.type);
+  } catch (e) {
+    console.error(`Gemini failed for test #${i}:`, e);
   }
+
+  // Wan 2.7
+  try {
+    const wanResult = await generateImageWithWan(tc, i);
+    await saveResultImage(wanResult, i, "wan27", tc.type);
+  } catch (e) {
+    console.error(`Wan 2.7 failed for test #${i}:`, e);
+  }
+  // }
   console.log("All tests complete.");
 }
 
